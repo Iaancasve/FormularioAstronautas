@@ -1,0 +1,128 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at 20% 20%, #0d1b2a, #000);
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+h1 {
+    color: #00d9ff;
+    text-shadow: 0 0 10px #00d9ff, 0 0 20px #007bff;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+form {
+    background: rgba(13, 27, 42, 0.9);
+    border: 2px solid #00d9ff;
+    border-radius: 15px;
+    padding: 25px 30px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #00d9ff;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="file"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #00d9ff;
+    border-radius: 8px;
+    background: #0a192f;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #00ffaa;
+    box-shadow: 0 0 10px #00ffaa;
+}
+
+
+.especialidades {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.especialidades input {
+    margin-right: 6px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #00ffaa;
+    transform: scale(1.2);
+}
+
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 8px;
+    accent-color: #00ffaa;
+}
+
+
+button[type="button"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #00d9ff, #00ffaa);
+    color: #000;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="button"]:hover {
+    background: linear-gradient(45deg, #00ffaa, #00d9ff);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffaa;
+}
+
+
+textarea {
+    resize: none;
+}
+
+.valido {
+    border: 2px solid #00ff00 !important;
+    background-color: #003300 !important;
+}
+
+.invalido {
+    border: 2px solid #ff0000 !important;
+    background-color: #330000 !important;
+}
